@@ -18,6 +18,7 @@ p, li { color: var(--fg); }
 a { color: var(--accent); }
 ul { padding-left: 20px; }
 .card { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 16px 0; }
+.btn { display: inline-block; padding: 12px 24px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
 footer { padding-top: 16px; padding-bottom: 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 .del-form { display: grid; gap: 6px; margin: 12px 0 8px; max-width: 480px; }
 .del-form label { font-size: 14px; font-weight: 600; margin-top: 8px; }
@@ -29,4 +30,4 @@ footer { padding-top: 16px; padding-bottom: 32px; border-top: 1px solid var(--li
 #del-msg { min-height: 1.5em; margin: 8px 0 0; font-size: 15px; }
 .del-ok { color: var(--accent); }
 .del-bad { color: #b42318; }
-@media (prefers-color-scheme: dark) { .del-bad { color: #fda29b; } .del-form button { color: #06201d; } }
+@media (prefers-color-scheme: dark) { .del-bad { color: #fda29b; } .del-form button, .btn { color: #06201d; } }
